@@ -1,6 +1,6 @@
 - 👋 Hi, I’m @hennique
 - 👀 I’m interested in games, music, anime and learning
-- 🌱 I’m currently learning Lua
+- 🌱 I’m currently learning JavaScript
 - 💞️ I’m looking to collaborate on almost anything
 
 <!---
